@@ -1,11 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="merlin-mark-light.png">
-    <img src="merlin-mark-dark.png" width="86" alt="Merlin">
-  </picture>
+  <img src="github_header.png" alt="Alejandro Jiménez · Merlin — Marketing, Performance e IA" width="100%">
 </p>
-
-<h1 align="center">Merlin</h1>
 
 <p align="center">
   <b>Marketing digital&nbsp;·&nbsp;E-commerce&nbsp;·&nbsp;Automatización con IA</b><br>
@@ -14,6 +9,7 @@
 
 <p align="center">
   <a href="mailto:cmalejandrojimenez@gmail.com"><img src="https://img.shields.io/badge/Contacto-Email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/alejandro-jimenez-pareja/"><img src="https://img.shields.io/badge/LinkedIn-Alejandro%20Jim%C3%A9nez-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Pereira-Colombia-1A1A1A?style=for-the-badge&logo=googlemaps&logoColor=white">
   <img src="https://komarev.com/ghpvc/?username=cmalejandrojimenez&label=Visitas&color=1A1A1A&style=for-the-badge">
 </p>
@@ -54,6 +50,6 @@ Trabajo en la intersección entre **marketing, e-commerce e inteligencia artific
 
 ### Hablemos
 
-¿Tienes una tienda, una marca o una idea que quieras llevar a vender más con tecnología? Escríbeme a **cmalejandrojimenez@gmail.com**.
+¿Tienes una tienda, una marca o una idea que quieras llevar a vender más con tecnología? Escríbeme a **cmalejandrojimenez@gmail.com** o conéctate conmigo en **[LinkedIn](https://www.linkedin.com/in/alejandro-jimenez-pareja/)**.
 
-<p align="center"><sub>Marketing con estrategia, ejecución con magia.</sub></p>
+<p align="center"><sub>Marketing con estrategia, ejecución con magia. ✦ Merlin · Digital Studio</sub></p>
