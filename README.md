@@ -43,10 +43,12 @@ Trabajo en la intersección entre **marketing, e-commerce e inteligencia artific
 | **[Calculadora de Rentabilidad de Pauta](https://github.com/cmalejandrojimenez/calculadora-pauta)** · [**Demo en vivo ↗**](https://cmalejandrojimenez.github.io/calculadora-pauta/) | Sabe en segundos si tu campaña de Meta/Google Ads gana o pierde plata: ROAS, CPA, ROI y ROAS de equilibrio. |
 
 <p align="center"><sub>✦ PrestaApp — vistas del producto (datos de ejemplo)</sub></p>
-<p align="center">
-  <img src="presta_panel.png" width="49%">
-  <img src="presta_cobros.png" width="49%">
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="presta_panel.png" width="100%"><br><sub><b>Panel</b> · capital, cartera y mora</sub></td>
+    <td width="50%" align="center"><img src="presta_cobros.png" width="100%"><br><sub><b>Cobros del día</b> · con semáforo de mora</sub></td>
+  </tr>
+</table>
 
 ### Estadísticas
 
