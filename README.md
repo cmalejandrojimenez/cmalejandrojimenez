@@ -42,6 +42,12 @@ Trabajo en la intersección entre **marketing, e-commerce e inteligencia artific
 | **[Probador Virtual con IA](https://github.com/cmalejandrojimenez/probador-virtual-ia)** | Widget embebible + backend serverless: la clienta sube su foto y ve con IA cómo le queda la prenda. Cualquier CMS, sin exponer claves, con habeas data. |
 | **[Calculadora de Rentabilidad de Pauta](https://github.com/cmalejandrojimenez/calculadora-pauta)** · [**Demo en vivo ↗**](https://cmalejandrojimenez.github.io/calculadora-pauta/) | Sabe en segundos si tu campaña de Meta/Google Ads gana o pierde plata: ROAS, CPA, ROI y ROAS de equilibrio. |
 
+<p align="center"><sub>✦ PrestaApp — vistas del producto (datos de ejemplo)</sub></p>
+<p align="center">
+  <img src="presta_panel.png" width="49%">
+  <img src="presta_cobros.png" width="49%">
+</p>
+
 ### Estadísticas
 
 <p align="center">
