@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github_header.png" alt="Alejandro Jiménez · Merlin — Marketing, Performance e IA" width="100%">
+  <img src="github_header_animated.gif" alt="Alejandro Jiménez · Merlin — Marketing, Performance e IA" width="100%">
 </p>
 
 <p align="center">
