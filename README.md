@@ -38,7 +38,7 @@ Trabajo en la intersección entre **marketing, e-commerce e inteligencia artific
 
 | Proyecto | Qué es |
 |----------|--------|
-| **PrestaApp** · _SaaS · código privado_ | Sistema multi-tenant de gestión de préstamos para prestamistas (Colombia). Reemplaza el cuaderno y el Excel: dice a quién cobrar hoy, cuánta plata hay "en la calle" y la utilidad real. Amortización automática, mora con semáforo, cobranza por WhatsApp y cuadre de caja diario. App web instalable que funciona sin internet. |
+| **PrestaApp** · _Producto propio_ | Sistema multi-tenant de gestión de préstamos para prestamistas (Colombia). Reemplaza el cuaderno y el Excel: dice a quién cobrar hoy, cuánta plata hay "en la calle" y la utilidad real. Amortización automática, mora con semáforo, cobranza por WhatsApp y cuadre de caja diario. App web instalable que funciona sin internet. |
 | **[Probador Virtual con IA](https://github.com/cmalejandrojimenez/probador-virtual-ia)** | Widget embebible + backend serverless: la clienta sube su foto y ve con IA cómo le queda la prenda. Cualquier CMS, sin exponer claves, con habeas data. |
 | **[Calculadora de Rentabilidad de Pauta](https://github.com/cmalejandrojimenez/calculadora-pauta)** · [**Demo en vivo ↗**](https://cmalejandrojimenez.github.io/calculadora-pauta/) | Sabe en segundos si tu campaña de Meta/Google Ads gana o pierde plata: ROAS, CPA, ROI y ROAS de equilibrio. |
 
